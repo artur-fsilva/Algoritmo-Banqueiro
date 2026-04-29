@@ -1,0 +1,14 @@
+/Users/lucca/Documents/trabalho so/bin/Debug/net10.0/trabalho so
+/Users/lucca/Documents/trabalho so/bin/Debug/net10.0/trabalho so.deps.json
+/Users/lucca/Documents/trabalho so/bin/Debug/net10.0/trabalho so.runtimeconfig.json
+/Users/lucca/Documents/trabalho so/bin/Debug/net10.0/trabalho so.dll
+/Users/lucca/Documents/trabalho so/bin/Debug/net10.0/trabalho so.pdb
+/Users/lucca/Documents/trabalho so/obj/Debug/net10.0/trabalho so.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lucca/Documents/trabalho so/obj/Debug/net10.0/trabalho so.AssemblyInfoInputs.cache
+/Users/lucca/Documents/trabalho so/obj/Debug/net10.0/trabalho so.AssemblyInfo.cs
+/Users/lucca/Documents/trabalho so/obj/Debug/net10.0/trabalho so.csproj.CoreCompileInputs.cache
+/Users/lucca/Documents/trabalho so/obj/Debug/net10.0/trabalho so.dll
+/Users/lucca/Documents/trabalho so/obj/Debug/net10.0/refint/trabalho so.dll
+/Users/lucca/Documents/trabalho so/obj/Debug/net10.0/trabalho so.pdb
+/Users/lucca/Documents/trabalho so/obj/Debug/net10.0/trabalho so.genruntimeconfig.cache
+/Users/lucca/Documents/trabalho so/obj/Debug/net10.0/ref/trabalho so.dll
